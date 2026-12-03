@@ -1,8 +1,27 @@
-# S Clean
+<p align="center"><img src="build/icon.png" width="112" alt="Biểu tượng S Clean"></p>
 
-Ứng dụng dọn dẹp macOS của **Socin.org**: dọn rác, tìm file lớn, phân loại ảnh/video có xem thumbnail, tìm file trùng và ứng dụng trùng.
+<h1 align="center">S Clean</h1>
 
-© 2026 Socin.org. Bảo lưu mọi quyền (xem `LICENSE`).
+<p align="center"><b>Dọn dẹp máy Mac an toàn, nhìn thấy trước khi xoá.</b><br>Dọn rác, tìm file lớn, phân loại ảnh và video có thumbnail, tìm file trùng, quản lý ứng dụng, giải thích dung lượng ẩn.</p>
+
+<p align="center">
+  <img alt="macOS 11 trở lên" src="https://img.shields.io/badge/macOS-11%2B-555?logo=apple&logoColor=white">
+  <img alt="Phiên bản 1.2.0" src="https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-1.2.0-0e7490">
+  <img alt="Mặc định vào Thùng rác" src="https://img.shields.io/badge/m%E1%BA%B7c%20%C4%91%E1%BB%8Bnh-v%C3%A0o%20Th%C3%B9ng%20r%C3%A1c-f59e0b">
+</p>
+
+<p align="center">
+  <a href="#tính-năng">Tính năng</a> ·
+  <a href="#an-toàn">An toàn</a> ·
+  <a href="#chạy-và-build">Cài đặt</a> ·
+  <a href="https://socin.org">socin.org</a>
+</p>
+
+---
+
+S Clean là ứng dụng dọn dẹp macOS của [Socin](https://socin.org), dành cho người dùng Mac muốn lấy lại dung lượng mà không lo xoá nhầm: mọi thứ mặc định vào Thùng rác, ảnh, video và file lớn không bao giờ được tick sẵn, thư mục hệ thống luôn bị chặn.
+
+© 2026 Socin.org. Bảo lưu mọi quyền (xem [`LICENSE`](LICENSE)). Mã nguồn công khai để xem; sao chép hoặc phân phối lại cần Socin.org đồng ý bằng văn bản.
 
 ## Tính năng
 
@@ -54,3 +73,11 @@ renderer/          giao diện (HTML/CSS/JS thuần, không framework)
 build/             logo.svg, icon.png
 test/run.js        test logic bằng dữ liệu giả
 ```
+
+## Sản phẩm khác của Socin
+
+| Sản phẩm | Là gì |
+|---|---|
+| [Socin](https://socin.org) | Nền tảng quản lý mạng xã hội, chăm sóc khách hàng, nội dung và live bán hàng trên web |
+| [Socin Studio](https://github.com/samuelmastercheef/Socin) | Trợ lý AI chạy trên máy, mã nguồn mở |
+| [S Draw](https://github.com/samuelmastercheef/SDraw) | Phần mềm thiết kế nội thất 2D/3D có AI, mã nguồn mở |
